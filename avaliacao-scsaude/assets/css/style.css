@@ -1,0 +1,389 @@
+/* 
+ * Estilos Customizados - Sistema de Avaliação SC Saúde
+ * Cores: Vermelho #E42320, Azul #005BBB, Branco #FFFFFF
+ */
+
+/* Importar fonte Roboto */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+/* Variáveis CSS */
+:root {
+    --sc-red: #E42320;
+    --sc-blue: #005BBB;
+    --sc-white: #FFFFFF;
+    --sc-gray-light: #f8f9fa;
+    --sc-gray-medium: #6c757d;
+    --sc-gray-dark: #343a40;
+    --shadow-sm: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    --shadow-md: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    --border-radius: 0.375rem;
+}
+
+/* Reset e configurações globais */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--sc-gray-light);
+    color: var(--sc-gray-dark);
+    line-height: 1.6;
+}
+
+/* Header personalizado */
+.header-sc {
+    background: linear-gradient(135deg, var(--sc-red) 0%, var(--sc-blue) 100%);
+    color: var(--sc-white);
+    box-shadow: var(--shadow-md);
+    padding: 1rem 0;
+}
+
+.header-sc .navbar-brand {
+    color: var(--sc-white) !important;
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+.header-sc .nav-link {
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-weight: 500;
+    padding: 0.5rem 1rem !important;
+    border-radius: var(--border-radius);
+    transition: all 0.3s ease;
+}
+
+.header-sc .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--sc-white) !important;
+}
+
+.header-sc .dropdown-menu {
+    background-color: var(--sc-white);
+    border: none;
+    box-shadow: var(--shadow-md);
+}
+
+.header-sc .dropdown-item {
+    color: var(--sc-gray-dark);
+    padding: 0.5rem 1rem;
+}
+
+.header-sc .dropdown-item:hover {
+    background-color: var(--sc-gray-light);
+    color: var(--sc-blue);
+}
+
+/* Logo container */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo-container img {
+    max-height: 50px;
+    width: auto;
+}
+
+/* Cards personalizados */
+.card-sc {
+    border: none;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-sc:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.card-sc .card-header {
+    background: linear-gradient(135deg, var(--sc-blue) 0%, var(--sc-red) 100%);
+    color: var(--sc-white);
+    font-weight: 600;
+    border: none;
+    border-radius: var(--border-radius) var(--border-radius) 0 0;
+}
+
+/* Botões personalizados */
+.btn-sc-primary {
+    background-color: var(--sc-blue);
+    border-color: var(--sc-blue);
+    color: var(--sc-white);
+    font-weight: 500;
+    border-radius: var(--border-radius);
+    padding: 0.5rem 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.btn-sc-primary:hover {
+    background-color: #004494;
+    border-color: #004494;
+    color: var(--sc-white);
+    transform: translateY(-1px);
+}
+
+.btn-sc-secondary {
+    background-color: var(--sc-red);
+    border-color: var(--sc-red);
+    color: var(--sc-white);
+    font-weight: 500;
+    border-radius: var(--border-radius);
+    padding: 0.5rem 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.btn-sc-secondary:hover {
+    background-color: #c41e1c;
+    border-color: #c41e1c;
+    color: var(--sc-white);
+    transform: translateY(-1px);
+}
+
+.btn-sc-outline {
+    background-color: transparent;
+    border: 2px solid var(--sc-blue);
+    color: var(--sc-blue);
+    font-weight: 500;
+    border-radius: var(--border-radius);
+    padding: 0.5rem 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.btn-sc-outline:hover {
+    background-color: var(--sc-blue);
+    color: var(--sc-white);
+}
+
+/* Formulários personalizados */
+.form-control-sc {
+    border: 2px solid #e9ecef;
+    border-radius: var(--border-radius);
+    padding: 0.75rem 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control-sc:focus {
+    border-color: var(--sc-blue);
+    box-shadow: 0 0 0 0.2rem rgba(0, 91, 187, 0.25);
+}
+
+.form-label-sc {
+    font-weight: 600;
+    color: var(--sc-gray-dark);
+    margin-bottom: 0.5rem;
+}
+
+/* Tabelas personalizadas */
+.table-sc {
+    background-color: var(--sc-white);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+}
+
+.table-sc thead th {
+    background: linear-gradient(135deg, var(--sc-blue) 0%, var(--sc-red) 100%);
+    color: var(--sc-white);
+    font-weight: 600;
+    border: none;
+    padding: 1rem;
+}
+
+.table-sc tbody tr:hover {
+    background-color: rgba(0, 91, 187, 0.05);
+}
+
+.table-sc tbody td {
+    padding: 0.875rem 1rem;
+    border-color: #e9ecef;
+}
+
+/* Alertas personalizados */
+.alert-sc-success {
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+    border-left: 4px solid #28a745;
+}
+
+.alert-sc-danger {
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+    color: #721c24;
+    border-left: 4px solid var(--sc-red);
+}
+
+.alert-sc-warning {
+    background-color: #fff3cd;
+    border-color: #ffeaa7;
+    color: #856404;
+    border-left: 4px solid #ffc107;
+}
+
+.alert-sc-info {
+    background-color: #d1ecf1;
+    border-color: #bee5eb;
+    color: #0c5460;
+    border-left: 4px solid var(--sc-blue);
+}
+
+/* Sidebar */
+.sidebar-sc {
+    background-color: var(--sc-white);
+    border-right: 1px solid #e9ecef;
+    min-height: calc(100vh - 76px);
+    box-shadow: var(--shadow-sm);
+}
+
+.sidebar-sc .nav-link {
+    color: var(--sc-gray-dark);
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid #e9ecef;
+    transition: all 0.3s ease;
+}
+
+.sidebar-sc .nav-link:hover {
+    background-color: var(--sc-gray-light);
+    color: var(--sc-blue);
+}
+
+.sidebar-sc .nav-link.active {
+    background-color: var(--sc-blue);
+    color: var(--sc-white);
+}
+
+.sidebar-sc .nav-link i {
+    margin-right: 0.5rem;
+    width: 20px;
+}
+
+/* Content area */
+.content-area {
+    padding: 2rem;
+    min-height: calc(100vh - 76px);
+}
+
+/* Badge personalizado */
+.badge-sc-primary {
+    background-color: var(--sc-blue);
+    color: var(--sc-white);
+}
+
+.badge-sc-secondary {
+    background-color: var(--sc-red);
+    color: var(--sc-white);
+}
+
+/* Footer */
+.footer-sc {
+    background-color: var(--sc-gray-dark);
+    color: var(--sc-white);
+    padding: 2rem 0;
+    margin-top: auto;
+}
+
+/* Formulário de avaliação específico */
+.avaliacao-form .criterio-item {
+    background-color: var(--sc-white);
+    border: 1px solid #e9ecef;
+    border-radius: var(--border-radius);
+    margin-bottom: 1rem;
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.avaliacao-form .criterio-header {
+    font-weight: 600;
+    color: var(--sc-blue);
+    margin-bottom: 1rem;
+}
+
+.avaliacao-form .criterio-pergunta {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    color: var(--sc-gray-dark);
+}
+
+.avaliacao-form .nota-input {
+    max-width: 100px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .sidebar-sc {
+        min-height: auto;
+    }
+    
+    .content-area {
+        padding: 1rem;
+    }
+    
+    .logo-container {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .header-sc .navbar-brand {
+        font-size: 1.2rem;
+    }
+}
+
+/* Animações */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease;
+}
+
+/* Loading spinner */
+.spinner-sc {
+    border: 3px solid rgba(0, 91, 187, 0.3);
+    border-top: 3px solid var(--sc-blue);
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Utility classes */
+.text-sc-red {
+    color: var(--sc-red) !important;
+}
+
+.text-sc-blue {
+    color: var(--sc-blue) !important;
+}
+
+.bg-sc-red {
+    background-color: var(--sc-red) !important;
+}
+
+.bg-sc-blue {
+    background-color: var(--sc-blue) !important;
+}
+
+.border-sc-red {
+    border-color: var(--sc-red) !important;
+}
+
+.border-sc-blue {
+    border-color: var(--sc-blue) !important;
+}
